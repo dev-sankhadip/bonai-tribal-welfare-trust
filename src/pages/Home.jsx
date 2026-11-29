@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Sprout } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { focusAreas, initialPriorities } from '../data/content.js';
+import { bengaliThought, focusAreas, initialPriorities } from '../data/content.js';
 import { site } from '../data/site.js';
 import { Eyebrow, SectionHeading } from '../components/PageLayout.jsx';
 
@@ -93,10 +93,14 @@ export default function Home() {
       <section className="quote-band">
         <div className="container quote-band__inner">
           <span className="quote-mark" aria-hidden="true">“</span>
-          <blockquote>
-            {site.guidingPrinciple}
+          <blockquote lang="bn" className="bengali-thought">
+            {bengaliThought.line}
           </blockquote>
-          <p>Guiding principle · Trust Deed</p>
+          <p lang="bn">{bengaliThought.author} · {bengaliThought.source}</p>
+          <div className="quote-band__principle">
+            <span>{site.guidingPrinciple}</span>
+            <small>Guiding principle · Trust Deed</small>
+          </div>
         </div>
       </section>
 
