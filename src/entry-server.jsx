@@ -1,0 +1,12 @@
+import { renderToString } from 'react-dom/server';
+import { StaticRouter } from 'react-router';
+import App from './App.jsx';
+import './styles/global.css';
+
+export function render(path) {
+  return renderToString(
+    <StaticRouter location={path}>
+      <App />
+    </StaticRouter>,
+  );
+}
