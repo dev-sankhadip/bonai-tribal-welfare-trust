@@ -17,8 +17,20 @@ function getInitials(name) {
   return `${parts[0][0]}${parts[parts.length - 1][0]}`;
 }
 
-export default function TrusteeAvatar({ name, index }) {
+export default function TrusteeAvatar({ name, index, portrait }) {
   const palette = palettes[index % palettes.length];
+
+  if (portrait) {
+    return (
+      <img
+        className="trustee-card__avatar trustee-card__avatar--portrait"
+        src={portrait}
+        alt={`Portrait of ${name}`}
+        loading="lazy"
+        decoding="async"
+      />
+    );
+  }
 
   return (
     <svg

@@ -24,13 +24,16 @@ export default function Footer() {
           <span className="footer-note">
             <MapPin size={14} aria-hidden="true" />
             <span>
-              Village {site.address.village}, PS {site.address.policeStation}<br />
-              {site.address.district}, {site.address.state} {site.address.postalCode}
+              Vill &amp; P.O. {site.address.village}, P.S. {site.address.policeStation}<br />
+              Via {site.address.via}, Dist. {site.address.district}<br />
+              {site.address.state}, {site.address.country}, PIN {site.address.postalCode}
             </span>
           </span>
-          <a href={`tel:+91${site.contact.phone}`}>
-            <Phone size={14} aria-hidden="true" /> {site.contact.phone}
-          </a>
+          {site.contact.phones.map((phone) => (
+            <a key={phone} href={`tel:+91${phone}`}>
+              <Phone size={14} aria-hidden="true" /> {phone}
+            </a>
+          ))}
           <a href={`mailto:${site.contact.email}`}>
             <Mail size={14} aria-hidden="true" /> {site.contact.email}
           </a>

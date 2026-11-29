@@ -1,3 +1,8 @@
+import debapriyaSamantaPortrait from '../assets/trustees/debapriya-samanta.png';
+import pritiChaudhuriPortrait from '../assets/trustees/priti-chaudhuri.png';
+import rabindranathPaulPortrait from '../assets/trustees/rabindranath-paul.png';
+import sadhanKumarSamantaPortrait from '../assets/trustees/sadhan-kumar-samanta.png';
+
 export const focusAreas = [
   {
     number: '01',
@@ -135,14 +140,14 @@ export const governanceCommitments = [
 
 export const firstTrustees = [
   { name: 'Ajit Kumar Samanta', role: 'Settlor & Secretary' },
-  { name: 'Priti Chaudhuri', role: 'President' },
+  { name: 'Priti Chaudhuri', role: 'President', portrait: pritiChaudhuriPortrait },
   { name: 'Punachandra Hansda', role: 'Vice-President' },
-  { name: 'Debapriya Samanta', role: 'Treasurer' },
+  { name: 'Debapriya Samanta', role: 'Treasurer', portrait: debapriyaSamantaPortrait },
   { name: 'Sagar Jana', role: 'Trustee' },
-  { name: 'Sadhan Kumar Samanta', role: 'Trustee' },
+  { name: 'Sadhan Kumar Samanta', role: 'Trustee', portrait: sadhanKumarSamantaPortrait },
   { name: 'Asim Kumar Senapati', role: 'Trustee' },
   { name: 'Dipti Hajra', role: 'Trustee' },
-  { name: 'Rabindranath Paul', role: 'Trustee' },
+  { name: 'Rabindranath Paul', role: 'Trustee', portrait: rabindranathPaulPortrait },
   { name: 'Ranjan Hansda', role: 'Trustee' },
   { name: 'Latika Das Adhikari', role: 'Trustee' },
 ];

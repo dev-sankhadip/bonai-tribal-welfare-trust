@@ -3,20 +3,22 @@ const siteUrl = import.meta.env?.VITE_SITE_URL || 'https://example.org';
 export const site = {
   name: 'Bonai Tribal Welfare Development Trust',
   shortName: 'Bonai Trust',
-  region: 'Bonai, Sabang, West Midnapore, West Bengal, India',
+  region: 'Bonai, Sabang, Paschim Medinipur, Paschim Banga, India',
   siteUrl: siteUrl.replace(/\/$/, ''),
   description:
     'Bonai Tribal Welfare Development Trust is based in Bonai, West Bengal. Its stated charitable objects include education, health, livelihoods, heritage and community development.',
   guidingPrinciple: 'Empowering Communities, Preserving Heritage, Building Sustainable Futures.',
   contact: {
-    phone: '9434805661',
+    phones: ['9434805661', '8637576755'],
     email: 'bonaitribalweldevtrust@gmail.com',
   },
   address: {
     village: 'Bonai',
+    postOffice: 'Bonai',
     policeStation: 'Sabang',
-    district: 'West Midnapore',
-    state: 'West Bengal',
+    via: 'Dasagram',
+    district: 'Paschim Medinipur',
+    state: 'Paschim Banga (W.B.)',
     postalCode: '721467',
     country: 'India',
   },

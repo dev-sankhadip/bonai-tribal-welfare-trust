@@ -41,7 +41,7 @@ export default function About() {
               youth empowerment, environmental protection, and cultural heritage.
             </p>
             <p>
-              It names Bonai Village, Sabang Block, West Midnapore, West Bengal, as the initial area
+              It names Bonai Village, Sabang, Paschim Medinipur, Paschim Banga, as the initial area
               of operation. These are stated objects and priorities, not a report of programmes
               delivered or outcomes achieved.
             </p>
@@ -139,14 +139,15 @@ export default function About() {
             </div>
             <p>
               Names and roles are transcribed from the supplied Trust Deed. Personal and family
-              addresses are not displayed. The avatar illustrations are placeholders, not trustee
-              portraits or likenesses.
+              addresses are not displayed. Supplied portraits are used for Priti Chaudhuri,
+              Debapriya Samanta, Sadhan Kumar Samanta and Rabindranath Paul; other avatar
+              illustrations are placeholders, not likenesses.
             </p>
           </div>
           <ul className="trustees-grid">
             {firstTrustees.map((trustee, index) => (
               <li className="trustee-card" key={trustee.name}>
-                <TrusteeAvatar name={trustee.name} index={index} />
+                <TrusteeAvatar name={trustee.name} index={index} portrait={trustee.portrait} />
                 <div className="trustee-card__details">
                   <strong>{trustee.name}</strong>
                   <span>{trustee.role}</span>

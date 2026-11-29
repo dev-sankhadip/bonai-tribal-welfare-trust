@@ -34,8 +34,9 @@ export default function Contact() {
               <div>
                 <strong>Postal address</strong>
                 <p>
-                  Village {site.address.village}, PS {site.address.policeStation}<br />
-                  {site.address.district}, {site.address.state} {site.address.postalCode}, {site.address.country}
+                  Vill &amp; P.O. {site.address.village}, P.S. {site.address.policeStation}<br />
+                  Via {site.address.via}, Dist. {site.address.district}<br />
+                  {site.address.state}, {site.address.country}, PIN {site.address.postalCode}
                 </p>
               </div>
             </div>
@@ -50,7 +51,9 @@ export default function Contact() {
               <span><Phone size={19} aria-hidden="true" /></span>
               <div>
                 <strong>Phone</strong>
-                <a href={`tel:+91${site.contact.phone}`}>{site.contact.phone}</a>
+                {site.contact.phones.map((phone) => (
+                  <a key={phone} href={`tel:+91${phone}`}>{phone}</a>
+                ))}
               </div>
             </div>
             <Link to="/get-involved" className="text-link">
