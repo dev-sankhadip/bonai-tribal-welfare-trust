@@ -1,5 +1,4 @@
 import { Link } from 'react-router-dom';
-import brandMark from '../assets/bonai-mark.svg';
 
 export default function Brand({ footer = false }) {
   return (
@@ -8,7 +7,12 @@ export default function Brand({ footer = false }) {
       to="/"
       aria-label="Bonai Tribal Welfare Development Trust home"
     >
-      <img className="brand__mark" src={brandMark} alt="" aria-hidden="true" />
+      <img
+        className="brand__logo"
+        src="/bonai-trust-logo.jpg"
+        alt="Bonai Tribal Welfare Development Trust emblem"
+        decoding="async"
+      />
       <span className="brand__name">
         <strong>Bonai Trust</strong>
         <small>Tribal Welfare Development</small>

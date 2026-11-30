@@ -30,6 +30,13 @@ export default function Home() {
             </Link>
           </div>
         </div>
+        <div className="home-hero__seal">
+          <img
+            src="/bonai-trust-logo.jpg"
+            alt="Bonai Tribal Welfare Development Trust emblem"
+            decoding="async"
+          />
+        </div>
         <div className="home-hero__bottom">
           <span>COMMUNITY · DIGNITY · POSSIBILITY</span>
           <a href="#our-approach"><ArrowDown size={17} aria-hidden="true" /> Scroll to explore</a>
