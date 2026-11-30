@@ -223,8 +223,7 @@ p { line-height: 1.75; }
 .trustees-section { background: #eeece4; }
 .trustees-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 0; padding: 0; list-style: none; }
 .trustee-card { min-width: 0; overflow: hidden; border: 1px solid #dad7cc; background: var(--ivory); }
-.trustee-card__avatar { display: block; width: 100%; aspect-ratio: 4 / 3; }
-.trustee-card__avatar--portrait { height: clamp(164px, 16vw, 216px); object-fit: cover; object-position: center 27%; }
+.trustee-card__avatar { display: block; width: 100%; height: clamp(164px, 16vw, 216px); object-fit: cover; object-position: center 27%; }
 .trustee-card__details { min-height: 100px; display: flex; flex-direction: column; justify-content: center; gap: 7px; padding: 15px 17px; }
 .trustee-card__details strong { color: var(--forest); font-family: var(--serif); font-size: 16px; font-weight: 500; }
 .trustee-card__details span { color: #62675e; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }

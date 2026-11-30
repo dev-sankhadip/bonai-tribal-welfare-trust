@@ -1,15 +1,21 @@
-import { ArrowRight, BookOpen, HeartPulse, Sprout, UsersRound } from 'lucide-react';
-import { Link } from 'react-router-dom';
-import { Eyebrow, PageIntro } from '../components/PageLayout.jsx';
-import TrusteeAvatar from '../components/TrusteeAvatar.jsx';
+import {
+  ArrowRight,
+  BookOpen,
+  HeartPulse,
+  Sprout,
+  UsersRound,
+} from "lucide-react";
+import { Link } from "react-router-dom";
+import { Eyebrow, PageIntro } from "../components/PageLayout.jsx";
+import TrusteePortrait from "../components/TrusteePortrait.jsx";
 import {
   beneficiaryGroups,
   developmentCycle,
   firstTrustees,
   focusAreas,
   governanceCommitments,
-} from '../data/content.js';
-import { site } from '../data/site.js';
+} from "../data/content.js";
+import { site } from "../data/site.js";
 
 const objectIcons = [BookOpen, Sprout, HeartPulse, UsersRound];
 
@@ -18,7 +24,13 @@ export default function About() {
     <>
       <PageIntro
         eyebrow="Who we are"
-        title={<>A charitable purpose<br /><em>rooted in Bonai.</em></>}
+        title={
+          <>
+            A charitable purpose
+            <br />
+            <em>rooted in Bonai.</em>
+          </>
+        }
         description="The supplied Trust Deed describes charitable objects spanning education, healthcare, livelihoods, tribal and rural development, heritage and environmental protection."
       />
       <section className="about-story section-pad">
@@ -36,17 +48,20 @@ export default function About() {
             <Eyebrow>Our story</Eyebrow>
             <h2>Empowering communities. Preserving heritage.</h2>
             <p>
-              The Trust Deed describes a public charitable purpose that includes education, poverty
-              relief, healthcare, tribal and rural development, livelihood promotion, women and
-              youth empowerment, environmental protection, and cultural heritage.
+              The Trust Deed describes a public charitable purpose that includes
+              education, poverty relief, healthcare, tribal and rural
+              development, livelihood promotion, women and youth empowerment,
+              environmental protection, and cultural heritage.
             </p>
             <p>
-              It names Bonai Village, Sabang, Paschim Medinipur, Paschim Banga, as the initial area
-              of operation. These are stated objects and priorities, not a report of programmes
-              delivered or outcomes achieved.
+              It names Bonai Village, Sabang, Paschim Medinipur, Paschinbanga,
+              as the initial area of operation. These are stated objects and
+              priorities, not a report of programmes delivered or outcomes
+              achieved.
             </p>
             <Link className="text-link" to="/focus-areas">
-              Explore the charitable objects <ArrowRight size={17} aria-hidden="true" />
+              Explore the charitable objects{" "}
+              <ArrowRight size={17} aria-hidden="true" />
             </Link>
           </div>
         </div>
@@ -55,14 +70,21 @@ export default function About() {
         <div className="container beneficiaries-grid">
           <div>
             <Eyebrow>Who the deed names</Eyebrow>
-            <h2>For the public good,<br /><em>with particular care.</em></h2>
+            <h2>
+              For the public good,
+              <br />
+              <em>with particular care.</em>
+            </h2>
             <p>
-              The deed describes the public at large as beneficiaries, with particular emphasis on
-              communities and people who may face social or economic disadvantage.
+              The deed describes the public at large as beneficiaries, with
+              particular emphasis on communities and people who may face social
+              or economic disadvantage.
             </p>
           </div>
           <ul className="beneficiary-list">
-            {beneficiaryGroups.map((group) => <li key={group}>{group}</li>)}
+            {beneficiaryGroups.map((group) => (
+              <li key={group}>{group}</li>
+            ))}
           </ul>
         </div>
       </section>
@@ -72,8 +94,9 @@ export default function About() {
           <div className="approach-section__intro">
             <h2>Identify. Consult. Improve.</h2>
             <p>
-              The document describes a community-centred, need-based and sustainable approach,
-              intended to support empowerment rather than permanent dependence on assistance.
+              The document describes a community-centred, need-based and
+              sustainable approach, intended to support empowerment rather than
+              permanent dependence on assistance.
             </p>
           </div>
           <ol className="development-cycle">
@@ -90,7 +113,11 @@ export default function About() {
         <div className="container">
           <div className="values-heading">
             <Eyebrow>Objects named in the Trust Deed</Eyebrow>
-            <h2>Education, wellbeing<br />and opportunity.</h2>
+            <h2>
+              Education, wellbeing
+              <br />
+              and opportunity.
+            </h2>
           </div>
           <div className="values-grid">
             {focusAreas.slice(0, 4).map((area, index) => {
@@ -98,7 +125,9 @@ export default function About() {
               return (
                 <article className="value-card" key={area.number}>
                   <span className="value-card__index">{area.number}</span>
-                  <span className="value-card__icon"><Icon aria-hidden="true" /></span>
+                  <span className="value-card__icon">
+                    <Icon aria-hidden="true" />
+                  </span>
                   <h3>{area.title}</h3>
                   <p>{area.description}</p>
                 </article>
@@ -112,17 +141,22 @@ export default function About() {
           <div className="section-heading">
             <div>
               <Eyebrow>Governance provisions in the document</Eyebrow>
-              <h2>Care, oversight<br />and accountability.</h2>
+              <h2>
+                Care, oversight
+                <br />
+                and accountability.
+              </h2>
             </div>
             <p>
-              These are provisions described in the supplied Trust Deed, not independent
-              confirmation of their current implementation or approval status.
+              These are provisions described in the supplied Trust Deed, not
+              independent confirmation of their current implementation or
+              approval status.
             </p>
           </div>
           <div className="governance-grid">
             {governanceCommitments.map((item, index) => (
               <article className="governance-card" key={item.title}>
-                <span>{String(index + 1).padStart(2, '0')}</span>
+                <span>{String(index + 1).padStart(2, "0")}</span>
                 <h3>{item.title}</h3>
                 <p>{item.description}</p>
               </article>
@@ -135,19 +169,22 @@ export default function About() {
           <div className="section-heading">
             <div>
               <Eyebrow>People named in the document</Eyebrow>
-              <h2>First trustees<br />and office-bearers.</h2>
+              <h2>
+                First trustees
+                <br />
+                and office-bearers.
+              </h2>
             </div>
             <p>
-              Names and roles are transcribed from the supplied Trust Deed. Personal and family
-              addresses are not displayed. Supplied portraits are used for Priti Chaudhuri,
-              Debapriya Samanta, Sadhan Kumar Samanta and Rabindranath Paul; other avatar
-              illustrations are placeholders, not likenesses.
+              Names and roles are transcribed from the supplied Trust Deed.
+              Personal and family addresses are not displayed. All 11 trustee
+              cards feature portraits provided for publication.
             </p>
           </div>
           <ul className="trustees-grid">
-            {firstTrustees.map((trustee, index) => (
+            {firstTrustees.map((trustee) => (
               <li className="trustee-card" key={trustee.name}>
-                <TrusteeAvatar name={trustee.name} index={index} portrait={trustee.portrait} />
+                <TrusteePortrait name={trustee.name} src={trustee.portrait} />
                 <div className="trustee-card__details">
                   <strong>{trustee.name}</strong>
                   <span>{trustee.role}</span>
@@ -155,10 +192,6 @@ export default function About() {
               </li>
             ))}
           </ul>
-          <p className="trustees-note">
-            The document spells the Vice-President’s name differently in two places; this page
-            follows the detailed trustee schedule. Confirm the current roster before publication.
-          </p>
         </div>
       </section>
       <section className="about-note">

@@ -15,7 +15,7 @@ export const pageMetadata = {
   '/': {
     title: `${site.name} | Community-led development`,
     description:
-      'Explore Bonai Tribal Welfare Development Trust’s guiding principle, charitable objectives and initial priorities in West Bengal.',
+      'Explore Bonai Tribal Welfare Development Trust’s guiding principle, charitable objectives and initial priorities in Paschinbanga.',
   },
   '/about': {
     title: `About us | ${site.shortName}`,

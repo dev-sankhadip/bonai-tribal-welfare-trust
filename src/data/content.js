@@ -1,7 +1,14 @@
+import asimKumarSenapatiPortrait from "../assets/trustees/asim-kumar-senapati.png";
+import ajitKumarSamantaPortrait from "../assets/trustees/ajit-kumar-samanta.png";
 import debapriyaSamantaPortrait from "../assets/trustees/debapriya-samanta.png";
+import diptiHajraPortrait from "../assets/trustees/dipti-hajra.png";
+import latikaDasAdhikariPortrait from "../assets/trustees/latika-das-adhikari.png";
 import pritiChaudhuriPortrait from "../assets/trustees/priti-chaudhuri.png";
+import purnachandraHansdaPortrait from "../assets/trustees/purnachandra-hansda.png";
 import rabindranathPaulPortrait from "../assets/trustees/rabindranath-paul.png";
+import ranjanHansdaPortrait from "../assets/trustees/ranjan-hansda.png";
 import sadhanKumarSamantaPortrait from "../assets/trustees/sadhan-kumar-samanta.png";
+import sagarJanaPortrait from "../assets/trustees/sagar-jana.png";
 
 export const bengaliThought = {
   line: "“চিত্ত যেথা ভয়শূন্য, উচ্চ যেথা শির,\nজ্ঞান যেথা মুক্ত, যেথা গৃহের প্রাচীর...”",
@@ -145,33 +152,49 @@ export const governanceCommitments = [
 ];
 
 export const firstTrustees = [
-  { name: "Ajit Kumar Samanta", role: "Settlor & Secretary" },
+  {
+    name: "Ajit Kumar Samanta",
+    role: "Settlor & Secretary",
+    portrait: ajitKumarSamantaPortrait,
+  },
   {
     name: "Priti Chaudhuri",
     role: "President",
     portrait: pritiChaudhuriPortrait,
   },
-  { name: "Punachandra Hansda", role: "Vice-President" },
+  {
+    name: "Purnachandra Hansda",
+    role: "Vice-President",
+    portrait: purnachandraHansdaPortrait,
+  },
   {
     name: "Debapriya Samanta",
     role: "Treasurer",
     portrait: debapriyaSamantaPortrait,
   },
-  { name: "Sagar Jana", role: "Trustee" },
+  { name: "Sagar Jana", role: "Trustee", portrait: sagarJanaPortrait },
   {
     name: "Sadhan Kumar Samanta",
     role: "Trustee",
     portrait: sadhanKumarSamantaPortrait,
   },
-  { name: "Asim Kumar Senapati", role: "Trustee" },
-  { name: "Dipti Hajra", role: "Trustee" },
+  {
+    name: "Asim Kumar Senapati",
+    role: "Trustee",
+    portrait: asimKumarSenapatiPortrait,
+  },
+  { name: "Dipti Hajra", role: "Trustee", portrait: diptiHajraPortrait },
   {
     name: "Rabindranath Paul",
     role: "Trustee",
     portrait: rabindranathPaulPortrait,
   },
-  { name: "Ranjan Hansda", role: "Trustee" },
-  { name: "Latika Das Adhikari", role: "Trustee" },
+  { name: "Ranjan Hansda", role: "Trustee", portrait: ranjanHansdaPortrait },
+  {
+    name: "Latika Das Adhikari",
+    role: "Trustee",
+    portrait: latikaDasAdhikariPortrait,
+  },
 ];
 
 export const galleryImages = [

@@ -15,7 +15,7 @@ export default function Home() {
         />
         <div className="home-hero__veil" />
         <div className="container home-hero__content">
-          <Eyebrow light>Rooted in Bonai · West Bengal, India</Eyebrow>
+          <Eyebrow light>Rooted in Bonai · Paschinbanga, India</Eyebrow>
           <h1>A future that grows<br />from <em>within.</em></h1>
           <p>
             We believe lasting change begins when communities lead the way. Together, we can create
