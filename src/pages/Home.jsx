@@ -33,7 +33,7 @@ export default function Home() {
         <div className="home-hero__seal">
           <img
             src="/bonai-trust-logo.jpg"
-            alt="Bonai Tribal Welfare Development Trust emblem"
+            alt="Bonai Tribal Welfare & Development Trust emblem"
             decoding="async"
           />
         </div>
@@ -56,7 +56,7 @@ export default function Home() {
             <h2>Progress is strongest when it is <em>shaped together.</em></h2>
             <div className="intro-copy__bottom">
               <p>
-                Bonai Tribal Welfare Development Trust is committed to working alongside people and
+                Bonai Tribal Welfare & Development Trust is committed to working alongside people and
                 communities in Bonai. We listen first, respect local knowledge and believe every
                 person deserves the chance to shape their own future.
               </p>

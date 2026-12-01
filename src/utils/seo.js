@@ -15,7 +15,7 @@ export const pageMetadata = {
   '/': {
     title: `${site.name} | Community-led development`,
     description:
-      'Explore Bonai Tribal Welfare Development Trust’s guiding principle, charitable objectives and initial priorities in Paschinbanga.',
+      'Explore Bonai Tribal Welfare & Development Trust’s guiding principle, charitable objectives and initial priorities in Paschinbanga.',
   },
   '/about': {
     title: `About us | ${site.shortName}`,
@@ -45,12 +45,12 @@ export const pageMetadata = {
   '/get-involved': {
     title: `Get involved | ${site.shortName}`,
     description:
-      'Find ways to connect with Bonai Tribal Welfare Development Trust and support community-led development.',
+      'Find ways to connect with Bonai Tribal Welfare & Development Trust and support community-led development.',
   },
   '/contact': {
     title: `Contact us | ${site.shortName}`,
     description:
-      'Get in touch with Bonai Tribal Welfare Development Trust to share a question or explore working together.',
+      'Get in touch with Bonai Tribal Welfare & Development Trust to share a question or explore working together.',
   },
   '/404': {
     title: `Page not found | ${site.shortName}`,

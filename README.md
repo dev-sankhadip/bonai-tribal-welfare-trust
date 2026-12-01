@@ -1,4 +1,4 @@
-# Bonai Tribal Welfare Development Trust
+# Bonai Tribal Welfare & Development Trust
 
 Responsive, frontend-only website built with React, Vite and React Router. The production build includes prerendered HTML for each main route, a static 404 page, sitemap and robots file.
 
