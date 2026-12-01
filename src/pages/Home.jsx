@@ -1,6 +1,6 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Sprout } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { bengaliThought, focusAreas, initialPriorities } from '../data/content.js';
+import { bengaliThought, focusAreas } from '../data/content.js';
 import { site } from '../data/site.js';
 import { Eyebrow, SectionHeading } from '../components/PageLayout.jsx';
 
@@ -108,26 +108,6 @@ export default function Home() {
             <span>{site.guidingPrinciple}</span>
             <small>Guiding principle · Trust Deed</small>
           </div>
-        </div>
-      </section>
-
-      <section className="projects-section section-pad">
-        <div className="container">
-          <SectionHeading
-            eyebrow="Our work"
-            title="Initial development priorities"
-            description="The deed lists ten initial priorities. They are objectives for consideration, not active projects or completed work."
-            linkTo="/projects"
-            linkLabel="See all ten"
-          />
-          <ol className="home-priority-preview">
-            {initialPriorities.slice(0, 3).map((priority, index) => (
-              <li key={priority}>
-                <span>{String(index + 1).padStart(2, '0')}</span>
-                <strong>{priority}</strong>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 

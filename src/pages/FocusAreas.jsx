@@ -30,7 +30,6 @@ export default function FocusAreas() {
             ))}
           </ol>
           <div className="focus-directory__footer">
-            <p>These are deed objectives, not a record of programmes delivered or outcomes achieved.</p>
             <Link className="text-link" to="/contact">
               Ask a question <ArrowRight size={17} aria-hidden="true" />
             </Link>

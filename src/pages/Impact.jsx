@@ -1,7 +1,6 @@
 import { ArrowRight, Compass, MessageCircle, Scale } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { Eyebrow, PageIntro } from '../components/PageLayout.jsx';
-import { developmentCycle } from '../data/content.js';
 
 const principles = [
   {
@@ -27,34 +26,16 @@ export default function Impact() {
       <PageIntro
         eyebrow="Learning & accountability"
         title={<>Impact is more than<br /><em>a number.</em></>}
-        description="The supplied Trust Deed outlines charitable objects and initial priorities, but does not document programme outcomes or impact figures."
+        description="How the Trust Deed describes programme review, learning and accountability."
       />
       <section className="impact-statement">
         <div className="container impact-statement__inner">
           <span className="impact-statement__eyebrow">A commitment to transparency</span>
           <p>
-            The document describes intended charitable work, not completed programmes or measured
-            outcomes. No impact statistics or programme results are claimed on this website.
+            No programme results or impact figures were provided for this website. Future updates
+            should be based on documented evidence.
           </p>
           <span className="impact-statement__seal">HONESTY<br />OVER HYPE</span>
-        </div>
-      </section>
-      <section className="impact-cycle section-pad">
-        <div className="container">
-          <Eyebrow>Development process named in the deed</Eyebrow>
-          <h2>From listening<br />to learning.</h2>
-          <p>
-            This is the intended process described in the document; it is not a report that
-            programmes have completed these stages.
-          </p>
-          <ol className="cycle-list">
-            {developmentCycle.map((step, index) => (
-              <li key={step}>
-                <span>0{index + 1}</span>
-                <strong>{step}</strong>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
       <section className="impact-principles section-pad">

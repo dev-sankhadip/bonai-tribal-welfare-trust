@@ -9,14 +9,13 @@ export default function Projects() {
       <PageIntro
         eyebrow="Our work"
         title={<>Local ideas.<br /><em>Shared progress.</em></>}
-        description="The supplied deed names initial development priorities. Details of active projects, activities or results have not been provided."
+        description="Ten initial development priorities named in the Trust Deed."
       />
       <section className="projects-page section-pad">
         <div className="container">
           <div className="projects-note">
             <p>
-              <strong>The deed names these initial development priorities; they are not confirmed or completed projects.</strong>
-              <br />The document provides no implementation details, dates, budgets or results.
+              <strong>These are stated priorities, not a record of active or completed projects.</strong>
             </p>
           </div>
           <ol className="priority-grid">

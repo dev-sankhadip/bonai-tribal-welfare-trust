@@ -7,7 +7,7 @@ const ways = [
     icon: <MessageCircle aria-hidden="true" />,
     number: '01',
     title: 'Participate in planning',
-    description: 'The deed encourages community participation in planning, implementation and evaluation.',
+    description: 'Share local needs and ideas to inform planning and review.',
     action: 'Contact the Trust',
     to: '/contact',
   },
@@ -15,7 +15,7 @@ const ways = [
     icon: <HandHeart aria-hidden="true" />,
     number: '02',
     title: 'Volunteer and local groups',
-    description: 'The deed allows advisory, volunteer, youth and women’s groups to be formed. No active sign-up is listed here.',
+    description: 'Ask about volunteering or local groups.',
     action: 'Get in touch',
     to: '/contact',
   },
@@ -23,7 +23,7 @@ const ways = [
     icon: <Share2 aria-hidden="true" />,
     number: '03',
     title: 'Explore collaboration',
-    description: 'The deed allows collaboration with public institutions, schools, hospitals and charitable organisations; no current partnerships are listed.',
+    description: 'Explore collaboration with schools, hospitals, public institutions or charitable organisations.',
     action: 'Start a conversation',
     to: '/contact',
   },
@@ -35,14 +35,14 @@ export default function GetInvolved() {
       <PageIntro
         eyebrow="Be part of the conversation"
         title={<>There is room<br />for <em>all of us.</em></>}
-        description="The Trust Deed encourages community participation, volunteerism and lawful collaboration. Contact the Trust to ask about current opportunities."
+        description="Interested in taking part or exploring a partnership? Contact the Trust to ask what opportunities are available."
       />
       <section className="involved-section section-pad">
         <div className="container">
           <div className="involved-heading">
             <Eyebrow>Ways to connect</Eyebrow>
             <h2>Start where you are.</h2>
-            <p>These are participation pathways described in the deed, not a claim that groups or programmes are currently active.</p>
+            <p>These pathways are described in the deed; contact the Trust to check what is currently active.</p>
           </div>
           <div className="involved-grid">
             {ways.map((way) => (

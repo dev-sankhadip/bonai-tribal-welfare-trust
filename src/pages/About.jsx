@@ -1,10 +1,4 @@
-import {
-  ArrowRight,
-  BookOpen,
-  HeartPulse,
-  Sprout,
-  UsersRound,
-} from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Eyebrow, PageIntro } from "../components/PageLayout.jsx";
 import TrusteePortrait from "../components/TrusteePortrait.jsx";
@@ -12,12 +6,8 @@ import {
   beneficiaryGroups,
   developmentCycle,
   firstTrustees,
-  focusAreas,
   governanceCommitments,
 } from "../data/content.js";
-import { site } from "../data/site.js";
-
-const objectIcons = [BookOpen, Sprout, HeartPulse, UsersRound];
 
 export default function About() {
   return (
@@ -31,7 +21,7 @@ export default function About() {
             <em>rooted in Bonai.</em>
           </>
         }
-        description="The supplied Trust Deed describes charitable objects spanning education, healthcare, livelihoods, tribal and rural development, heritage and environmental protection."
+        description="The Trust Deed sets out a charitable purpose for Bonai, with Bonai Village, Sabang named as its initial area of operation."
       />
       <section className="about-story section-pad">
         <div className="container about-story__grid">
@@ -46,18 +36,12 @@ export default function About() {
           </div>
           <div className="about-story__copy">
             <Eyebrow>Our story</Eyebrow>
-            <h2>Empowering communities. Preserving heritage.</h2>
+            <h2>Purpose, place and public benefit.</h2>
             <p>
-              The Trust Deed describes a public charitable purpose that includes
-              education, poverty relief, healthcare, tribal and rural
-              development, livelihood promotion, women and youth empowerment,
-              environmental protection, and cultural heritage.
-            </p>
-            <p>
-              It names Bonai Village, Sabang, Paschim Medinipur, Paschinbanga,
-              as the initial area of operation. These are stated objects and
-              priorities, not a report of programmes delivered or outcomes
-              achieved.
+              The deed describes charitable objectives for the public benefit,
+              including education, health, livelihoods, culture and the
+              environment. These are stated aims, not a report of programmes
+              delivered or outcomes achieved.
             </p>
             <Link className="text-link" to="/focus-areas">
               Explore the charitable objects{" "}
@@ -109,33 +93,6 @@ export default function About() {
           </ol>
         </div>
       </section>
-      <section className="values-section section-pad">
-        <div className="container">
-          <div className="values-heading">
-            <Eyebrow>Objects named in the Trust Deed</Eyebrow>
-            <h2>
-              Education, wellbeing
-              <br />
-              and opportunity.
-            </h2>
-          </div>
-          <div className="values-grid">
-            {focusAreas.slice(0, 4).map((area, index) => {
-              const Icon = objectIcons[index];
-              return (
-                <article className="value-card" key={area.number}>
-                  <span className="value-card__index">{area.number}</span>
-                  <span className="value-card__icon">
-                    <Icon aria-hidden="true" />
-                  </span>
-                  <h3>{area.title}</h3>
-                  <p>{area.description}</p>
-                </article>
-              );
-            })}
-          </div>
-        </div>
-      </section>
       <section className="governance-section section-pad">
         <div className="container">
           <div className="section-heading">
@@ -177,8 +134,6 @@ export default function About() {
             </div>
             <p>
               Names and roles are transcribed from the supplied Trust Deed.
-              Personal and family addresses are not displayed. All 11 trustee
-              cards feature portraits provided for publication.
             </p>
           </div>
           <ul className="trustees-grid">
@@ -192,13 +147,6 @@ export default function About() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-      <section className="about-note">
-        <div className="container about-note__inner">
-          <span>GUIDING PRINCIPLE</span>
-          <p>{site.guidingPrinciple}</p>
-          <span>BONAI · WEST BENGAL, INDIA</span>
         </div>
       </section>
     </>

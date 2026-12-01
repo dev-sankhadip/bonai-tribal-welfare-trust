@@ -52,9 +52,6 @@ export default function Gallery() {
       />
       <section className="gallery-section section-pad">
         <div className="container">
-          <div className="gallery-disclaimer">
-            Images across this website are illustrative stock photography, not documentary photographs of Trust activities.
-          </div>
           <div className="gallery-grid">
             {galleryImages.map((image, index) => (
               <button
