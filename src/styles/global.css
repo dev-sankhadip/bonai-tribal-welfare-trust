@@ -169,7 +169,7 @@ p { line-height: 1.75; }
 
 /* Interior page introductions and About */
 .page-intro { position: relative; isolation: isolate; overflow: hidden; padding: 76px 0 70px; background: #eeece4; }
-.page-intro::after { position: absolute; z-index: -1; top: 50%; right: max(5%, calc((100% - 1200px) / 2)); width: clamp(150px, 18vw, 250px); aspect-ratio: 1; background: url('../assets/bonai-mark.svg') center / contain no-repeat; content: ""; opacity: .09; transform: translateY(-50%); pointer-events: none; }
+.page-intro::after { position: absolute; z-index: -1; top: 50%; right: max(5%, calc((100% - 1200px) / 2)); width: clamp(150px, 18vw, 250px); aspect-ratio: 1; background: url('/bonai-trust-logo.jpg') center / contain no-repeat; content: ""; opacity: .09; transform: translateY(-50%); pointer-events: none; }
 .page-intro__inner { position: relative; max-width: 1200px; }
 .page-intro .eyebrow { margin-bottom: 22px; }
 .page-intro h1 { max-width: 890px; margin-bottom: 22px; color: var(--forest); font-size: clamp(54px, 7vw, 88px); line-height: 1.03; }
@@ -239,19 +239,17 @@ p { line-height: 1.75; }
 .focus-directory__heading .eyebrow { margin-bottom: 0; }
 .focus-directory__heading > p:last-child { margin: 0; color: #62675e; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 .focus-directory__list { margin: 0; padding: 0; list-style: none; }
-.focus-directory__item { display: grid; grid-template-columns: 48px 1fr 28px; align-items: start; gap: 18px; padding: 25px 14px; border-bottom: 1px solid var(--line); border-left: 2px solid transparent; transition: background .2s, border-color .2s; }
+.focus-directory__item { display: grid; grid-template-columns: 48px 1fr; align-items: start; gap: 18px; padding: 25px 14px; border-bottom: 1px solid var(--line); border-left: 2px solid transparent; transition: background .2s, border-color .2s; }
 .focus-directory__item:hover { border-left-color: var(--terracotta); background: #fffefa; }
 .focus-directory__number { display: grid; width: 38px; height: 38px; place-items: center; border: 1px solid #d6d3c8; border-radius: 50%; color: var(--terracotta); background: #fffefa; font-family: var(--serif); font-size: 16px; }
 .focus-directory__item h2 { margin-bottom: 8px; color: var(--forest); font-size: clamp(22px, 2.5vw, 29px); line-height: 1.2; }
 .focus-directory__item p { max-width: 760px; margin: 0; color: #59645b; font-size: 14px; line-height: 1.8; }
-.focus-directory__arrow { margin-top: 5px; color: #a7a28f; }
 .focus-directory__footer { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 28px; }
 .focus-directory__footer p { margin: 0; color: #62675e; font-size: 12px; }
 
 /* Projects */
 .projects-page { background: var(--ivory); }
-.projects-note { display: flex; align-items: flex-start; gap: 17px; max-width: 780px; margin-bottom: 42px; padding: 20px 23px; border-left: 2px solid var(--gold); background: #eeece4; }
-.projects-note__mark { display: grid; flex-shrink: 0; width: 34px; height: 34px; place-items: center; color: var(--forest); border: 1px solid #d3c7ac; border-radius: 50%; }
+.projects-note { max-width: 780px; margin-bottom: 42px; padding: 20px 23px; border-left: 2px solid var(--gold); background: #eeece4; }
 .projects-note p { margin-bottom: 0; color: #59645b; font-size: 13px; line-height: 1.7; }
 .projects-note strong { color: var(--forest); }
 .priority-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 32px; margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
@@ -485,9 +483,8 @@ p { line-height: 1.75; }
   .about-note__inner p { font-size: 20px; text-align: left; }
   .focus-directory__heading { align-items: flex-start; flex-direction: column; gap: 8px; }
   .focus-directory.section-pad { padding-block: 58px; }
-  .focus-directory__item { grid-template-columns: 40px 1fr; gap: 10px; padding: 20px 8px; }
+  .focus-directory__item { gap: 10px; padding: 20px 8px; }
   .focus-directory__item h2 { font-size: 23px; }
-  .focus-directory__arrow { display: none; }
   .focus-directory__footer { align-items: flex-start; flex-direction: column; gap: 15px; }
   .projects-note { padding: 16px; }
   .priority-grid { grid-template-columns: 1fr; }

@@ -1,5 +1,5 @@
-import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
 import { focusAreas } from '../data/content.js';
 import { PageIntro } from '../components/PageLayout.jsx';
 
@@ -26,7 +26,6 @@ export default function FocusAreas() {
                   <h2>{area.title}</h2>
                   <p>{area.description}</p>
                 </div>
-                <ArrowRight className="focus-directory__arrow" size={20} aria-hidden="true" />
               </li>
             ))}
           </ol>

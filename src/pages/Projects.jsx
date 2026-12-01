@@ -14,7 +14,6 @@ export default function Projects() {
       <section className="projects-page section-pad">
         <div className="container">
           <div className="projects-note">
-            <span className="projects-note__mark"><ArrowUpRight size={19} /></span>
             <p>
               <strong>The deed names these initial development priorities; they are not confirmed or completed projects.</strong>
               <br />The document provides no implementation details, dates, budgets or results.

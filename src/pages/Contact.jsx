@@ -88,7 +88,7 @@ export default function Contact() {
                 <span className="field-hint">At least 10 characters, up to 2,000.</span>
               </div>
               <button className="button contact-submit" type="submit">
-                Check message <ArrowUpRight size={17} aria-hidden="true" />
+                Check message
               </button>
               <p className="form-notice" role="note">
                 This form is a preview and is not connected to an inbox. Please do not include sensitive information.
